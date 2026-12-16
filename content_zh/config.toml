@@ -1,0 +1,42 @@
+[site]
+title = "李明祥"
+last_updated = "2026 年 12 月"
+
+[author]
+name = "李明祥"
+title = "人工智能专业硕士研究生"
+institution = "中国科学技术大学"
+
+[social]
+location = "中国合肥"
+location_details = ["中国合肥"]
+
+[[navigation]]
+title = "个人简介"
+type = "page"
+target = "about"
+href = "/#about"
+
+[[navigation]]
+title = "学术论文"
+type = "page"
+target = "publications"
+href = "/#publications"
+
+[[navigation]]
+title = "教育背景"
+type = "page"
+target = "education"
+href = "/#education"
+
+[[navigation]]
+title = "科研经历"
+type = "page"
+target = "experience"
+href = "/#experience"
+
+[[navigation]]
+title = "荣誉奖项"
+type = "page"
+target = "awards"
+href = "/#awards"

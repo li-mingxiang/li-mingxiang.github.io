@@ -1,0 +1,8 @@
+type = "card"
+title = "学术论文"
+
+[[items]]
+title = "ShapeNav: 3D Geometric Perception and Reasoning for Multi-Floor Vision-and-Language Navigation"
+subtitle = "34th ACM International Conference on Multimedia · ACM MM 2026 · Oral"
+date = "2026"
+content = "[论文 · OpenReview](https://openreview.net/forum?id=dQujukOWGC)　[ACM Digital Library](https://doi.org/10.1145/3767308.3835502)"

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://li-mingxiang.github.io/sitemap.xml

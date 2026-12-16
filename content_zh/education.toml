@@ -1,0 +1,13 @@
+type = "card"
+title = "教育背景"
+
+[[items]]
+title = "中国科学技术大学（USTC）"
+subtitle = "人工智能硕士在读"
+date = "2026.09 – 至今"
+content = "信息科学技术学院"
+
+[[items]]
+title = "杭州电子科技大学（HDU）"
+subtitle = "自动化 · 工学学士"
+date = "2022.09 – 2026.06"

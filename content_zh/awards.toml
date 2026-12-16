@@ -1,0 +1,33 @@
+type = "card"
+title = "荣誉奖项"
+
+[[items]]
+title = "浙江省优秀毕业生（本科）"
+subtitle = ""
+date = "2026.03"
+
+[[items]]
+title = "国家奖学金（前 1%）"
+subtitle = ""
+date = "2025.12"
+
+[[items]]
+title = "美国大学生数学建模竞赛（MCM）"
+subtitle = "M 奖（Meritorious Winner）"
+date = "2025.12"
+
+[[items]]
+title = "第十九届全国大学生智能汽车竞赛"
+subtitle = "国赛一等奖"
+date = "2025.09"
+content = "[在哔哩哔哩观看比赛视频 ↗](https://www.bilibili.com/video/BV13VW3eTEfB/)"
+
+[[items]]
+title = "杭州电子科技大学圣光机联合学院十佳大学生"
+subtitle = ""
+date = "2025.04"
+
+[[items]]
+title = "杭州电子科技大学一等奖学金（5 次）"
+subtitle = ""
+date = "2022 – 2026"

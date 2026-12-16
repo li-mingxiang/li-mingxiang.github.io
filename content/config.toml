@@ -1,0 +1,65 @@
+[site]
+title = "Mingxiang Li"
+description = "Mingxiang Li is a graduate student in Artificial Intelligence at USTC. His research interests include large language models, AI agents and vision-language navigation."
+favicon = "/favicon.svg"
+last_updated = "December 2026"
+
+[author]
+name = "Mingxiang Li"
+title = "Graduate Student in Artificial Intelligence"
+institution = "University of Science and Technology of China"
+avatar = "/profile.jpg"
+
+[social]
+email = "lmx22@mail.ustc.edu.cn"
+location = "Hefei, China"
+location_details = ["Hefei, China"]
+github = "https://github.com/li-mingxiang"
+wechat = "L13370643225"
+
+[features]
+enable_likes = false
+enable_one_page_mode = true
+
+[i18n]
+enabled = true
+locales = ["en", "zh"]
+default_locale = "en"
+mode = "fixed"
+fixed_locale = "en"
+persist = true
+switcher = true
+
+[i18n.labels]
+en = "English"
+zh = "中文"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/#about"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/#publications"
+
+[[navigation]]
+title = "Education"
+type = "page"
+target = "education"
+href = "/#education"
+
+[[navigation]]
+title = "Experience"
+type = "page"
+target = "experience"
+href = "/#experience"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/#awards"
