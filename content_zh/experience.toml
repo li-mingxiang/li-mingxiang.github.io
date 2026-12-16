@@ -1,0 +1,8 @@
+type = "card"
+title = "科研经历"
+
+[[items]]
+title = "香港中文大学（CUHK）"
+subtitle = "科研实习生"
+date = "2026.06 – 至今"
+content = "计算机科学与工程学系（CSE）"

@@ -1,0 +1,9 @@
+type = "about"
+[profile]
+research_interests = ["Large Language Models","AI Agents","Vision-Language Navigation"]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+source = "bio.md"
+title = "About Me"

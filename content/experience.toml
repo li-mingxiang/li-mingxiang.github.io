@@ -1,0 +1,8 @@
+type = "card"
+title = "Research Experience"
+
+[[items]]
+title = "The Chinese University of Hong Kong (CUHK)"
+subtitle = "Research Intern"
+date = "Jun 2026 – Present"
+content = "Department of Computer Science and Engineering (CSE)"

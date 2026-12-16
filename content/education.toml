@@ -1,0 +1,13 @@
+type = "card"
+title = "Education"
+
+[[items]]
+title = "University of Science and Technology of China (USTC)"
+subtitle = "M.S. Student in Artificial Intelligence"
+date = "Sep 2026 – Present"
+content = "School of Information Science and Technology"
+
+[[items]]
+title = "Hangzhou Dianzi University (HDU)"
+subtitle = "B.Eng. in Automation"
+date = "Sep 2022 – Jun 2026"

@@ -1,0 +1,33 @@
+type = "card"
+title = "Honors and Awards"
+
+[[items]]
+title = "Outstanding Graduate of Zhejiang Province (Undergraduate)"
+subtitle = ""
+date = "Mar 2026"
+
+[[items]]
+title = "National Scholarship (Top 1%)"
+subtitle = ""
+date = "Dec 2025"
+
+[[items]]
+title = "Mathematical Contest in Modeling (MCM)"
+subtitle = "Meritorious Winner (M Award)"
+date = "Dec 2025"
+
+[[items]]
+title = "19th National University Students Intelligent Car Competition"
+subtitle = "First Prize, National Finals"
+date = "Sep 2025"
+content = "[Watch the competition video on Bilibili ↗](https://www.bilibili.com/video/BV13VW3eTEfB/)"
+
+[[items]]
+title = "Top 10 Outstanding Student, ITMO Joint Institute, Hangzhou Dianzi University"
+subtitle = ""
+date = "Apr 2025"
+
+[[items]]
+title = "First-Class Scholarship of Hangzhou Dianzi University (5 times)"
+subtitle = ""
+date = "2022 – 2026"
